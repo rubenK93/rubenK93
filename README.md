@@ -14,17 +14,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi, I'm Ruben
+# 👋 Hi, I'm Ruben
 
 Full-stack software engineer with over 8 years shipping production web applications.
-Based in Yerevan, Armenia, working with clients across European hours.
+📍Based in Yerevan, Armenia!
 
 ## What I work with
 
 - **Backend:** PHP, Laravel, Node.js, Slim Framework
 - **Frontend:** React, Vue.js (Vue 2 and 3), TypeScript, JavaScript, Alpine.js, Tailwind CSS, Blade
-- **Databases:** MySQL, PostgreSQL
-- **Practice:** REST API design, multi-tenant SaaS, admin panels with role-based access control, third-party integrations, Docker, CI/CD, PHPUnit
+- **Databases:** PostgreSQL, MySQL, MongoDB, Redis — query optimization, caching layers, read replicas, and data sharding
+- **Practice:** REST API design, multi-tenant SaaS, admin panels with role-based access control, third-party integrations, PHPUnit
+- **DevOps, Linux & Networks:** Docker, CI/CD, GitHub Actions, AWS, Nginx, Linux administration
+- **AI & Automation:** OpenAI API, Function calling, RAG pipelines, n8n, Automated data collection and processing
 
 ## Contact
 
